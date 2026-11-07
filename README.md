@@ -2,7 +2,7 @@
 
 Code, result tables and figure scripts for the article:
 
-> \[Authors\] (2026). *When does symbolic regression add to tower micrometeorology? Eight equation-discovery methods tested on known laws and on an Amazonian flux-tower record.* Submitted to *Environmental Modelling & Software*.
+> \[Authors\] (2026). *When does symbolic regression add to tower micrometeorology? Eight equation-discovery methods tested on known laws and on an Amazonian flux-tower record.* Submitted to *Theoretical and Applied Climatology*.
 
 **In one sentence:** eight equation-discovery engines (PySR, Operon, gplearn, SINDy, DSO, PhySO, AI Feynman, KAN) and the AI-Lorenz pipeline are tested on ten known micrometeorological laws, two dynamical systems and an audited flux-tower record from Rebio Jaru (Rondônia, Brazil).
 
